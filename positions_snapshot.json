@@ -1,6 +1,6 @@
 {
-  "snapshot_at": "2026-11-30T11:45:11.053193+00:00",
-  "equity": 97779.33,
+  "snapshot_at": "2026-11-30T11:50:08.274324+00:00",
+  "equity": 97817.34,
   "peak_equity": 100342.15,
   "equity_market_open": false,
   "positions": [
@@ -9,20 +9,20 @@
       "qty": 279.508,
       "side": "long",
       "avg_entry_price": 333.103113,
-      "current_price": 334.76,
-      "unrealized_pl": 463.113172,
-      "unrealized_plpc": 0.00497,
-      "market_value": 93568.09808
+      "current_price": 334.86,
+      "unrealized_pl": 491.063972,
+      "unrealized_plpc": 0.00527,
+      "market_value": 93596.04888
     },
     {
       "symbol": "QQQ",
       "qty": 143.627,
       "side": "long",
       "avg_entry_price": 645.4,
-      "current_price": 655.8,
-      "unrealized_pl": 1493.7208,
-      "unrealized_plpc": 0.01611,
-      "market_value": 94190.5866
+      "current_price": 655.87,
+      "unrealized_pl": 1503.77469,
+      "unrealized_plpc": 0.01622,
+      "market_value": 94200.64049
     }
   ]
 }
