@@ -1,28 +1,18 @@
 {
-  "snapshot_at": "2026-11-30T14:35:11.486248+00:00",
-  "equity": 97077.18,
+  "snapshot_at": "2026-11-30T14:40:10.809924+00:00",
+  "equity": 96920.36,
   "peak_equity": 100342.15,
   "equity_market_open": true,
   "positions": [
-    {
-      "symbol": "GLD",
-      "qty": 279.508,
-      "side": "long",
-      "avg_entry_price": 333.103113,
-      "current_price": 331.77,
-      "unrealized_pl": -372.615748,
-      "unrealized_plpc": -0.004,
-      "market_value": 92732.36916
-    },
     {
       "symbol": "QQQ",
       "qty": 143.627,
       "side": "long",
       "avg_entry_price": 645.4,
-      "current_price": 656.66,
-      "unrealized_pl": 1617.24002,
-      "unrealized_plpc": 0.01745,
-      "market_value": 94314.10582
+      "current_price": 656.07,
+      "unrealized_pl": 1532.50009,
+      "unrealized_plpc": 0.01653,
+      "market_value": 94229.36589
     }
   ]
 }
