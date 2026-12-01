@@ -1,7 +1,18 @@
 {
-  "snapshot_at": "2026-12-01T19:05:10.507689+00:00",
-  "equity": 96716.85,
+  "snapshot_at": "2026-12-01T19:10:09.903033+00:00",
+  "equity": 96714.86,
   "peak_equity": 100342.15,
   "equity_market_open": true,
-  "positions": []
+  "positions": [
+    {
+      "symbol": "GLD",
+      "qty": 199.0,
+      "side": "long",
+      "avg_entry_price": 330.74,
+      "current_price": 330.73,
+      "unrealized_pl": -1.99,
+      "unrealized_plpc": -3e-05,
+      "market_value": 65815.27
+    }
+  ]
 }
