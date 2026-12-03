@@ -1,7 +1,7 @@
 {
-  "snapshot_at": "2026-12-03T14:25:08.794107+00:00",
+  "snapshot_at": "2026-12-03T14:30:13.761226+00:00",
   "equity": 96708.06,
   "peak_equity": 100342.15,
-  "equity_market_open": false,
+  "equity_market_open": true,
   "positions": []
 }
