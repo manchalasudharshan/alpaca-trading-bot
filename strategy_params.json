@@ -15,9 +15,9 @@
   },
   "trend_following": {
     "fast_ema": {
-      "GLD": 65,
+      "GLD": 75,
       "USO": 85,
-      "SPY": 49,
+      "SPY": 56,
       "QQQ": 75
     },
     "slow_ema": {
