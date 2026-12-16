@@ -1,7 +1,18 @@
 {
-  "snapshot_at": "2026-12-16T20:15:11.836216+00:00",
-  "equity": 96496.33,
+  "snapshot_at": "2026-12-16T20:20:11.019044+00:00",
+  "equity": 96568.03,
   "peak_equity": 100342.15,
   "equity_market_open": true,
-  "positions": []
+  "positions": [
+    {
+      "symbol": "USO",
+      "qty": 707.821,
+      "side": "long",
+      "avg_entry_price": 132.27,
+      "current_price": 132.37,
+      "unrealized_pl": 70.7821,
+      "unrealized_plpc": 0.00076,
+      "market_value": 93694.26577
+    }
+  ]
 }
