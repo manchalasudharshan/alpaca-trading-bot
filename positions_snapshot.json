@@ -1,18 +1,28 @@
 {
-  "snapshot_at": "2026-12-17T14:40:11.303264+00:00",
-  "equity": 99133.87,
+  "snapshot_at": "2026-12-17T14:45:14.166483+00:00",
+  "equity": 99143.14,
   "peak_equity": 100342.15,
   "equity_market_open": true,
   "positions": [
+    {
+      "symbol": "SPY",
+      "qty": 135.791,
+      "side": "long",
+      "avg_entry_price": 708.251992,
+      "current_price": 708.14,
+      "unrealized_pl": -15.207506,
+      "unrealized_plpc": -0.00016,
+      "market_value": 96159.03874
+    },
     {
       "symbol": "USO",
       "qty": 707.821,
       "side": "long",
       "avg_entry_price": 132.27,
-      "current_price": 135.995,
-      "unrealized_pl": 2636.633225,
-      "unrealized_plpc": 0.02816,
-      "market_value": 96260.116895
+      "current_price": 136.02,
+      "unrealized_pl": 2654.32875,
+      "unrealized_plpc": 0.02835,
+      "market_value": 96277.81242
     }
   ]
 }
