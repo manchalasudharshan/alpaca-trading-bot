@@ -29,3 +29,4 @@ timestamp,instrument,direction,entry_price,exit_price,profit_loss,position_size,
 2026-12-01T20:55:09.450442+00:00,GLD,long,330.710000,331.038115,93.08,283.678,trend_following,hard stop hit: bar breached 331.0381,96716.85,
 2026-12-09T15:20:06.875915+00:00,SPY,long,727.465000,726.550036,-117.98,128.95,trend_following,hard stop hit: bar breached 726.5500,96708.06,-0.122
 2026-12-15T20:25:10.203962+00:00,GLD,long,340.000000,340.077283,21.29,275.432,trend_following,hard stop hit: bar breached 340.0773,96543.25,
+2026-12-17T17:15:10.709895+00:00,USO,long,132.240000,136.620072,3100.31,707.821,trend_following,hard stop hit: bar breached 136.6201,96497.24,
