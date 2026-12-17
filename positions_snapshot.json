@@ -1,18 +1,28 @@
 {
-  "snapshot_at": "2026-12-17T17:55:10.922544+00:00",
-  "equity": 100693.45,
+  "snapshot_at": "2026-12-17T18:00:16.736811+00:00",
+  "equity": 100726.91,
   "peak_equity": 100955.31,
   "equity_market_open": true,
   "positions": [
+    {
+      "symbol": "GLD",
+      "qty": 287.821,
+      "side": "long",
+      "avg_entry_price": 339.6,
+      "current_price": 339.57,
+      "unrealized_pl": -8.63463,
+      "unrealized_plpc": -9e-05,
+      "market_value": 97735.37697
+    },
     {
       "symbol": "SPY",
       "qty": 135.791,
       "side": "long",
       "avg_entry_price": 708.251992,
-      "current_price": 716.74,
-      "unrealized_pl": 1152.595094,
-      "unrealized_plpc": 0.01198,
-      "market_value": 97326.84134
+      "current_price": 717.0101,
+      "unrealized_pl": 1189.272243,
+      "unrealized_plpc": 0.01237,
+      "market_value": 97363.518489
     }
   ]
 }
