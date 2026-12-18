@@ -1,18 +1,7 @@
 {
-  "snapshot_at": "2026-12-18T14:35:15.344530+00:00",
-  "equity": 100459.81,
+  "snapshot_at": "2026-12-18T14:40:12.020697+00:00",
+  "equity": 100458.76,
   "peak_equity": 100967.44,
   "equity_market_open": true,
-  "positions": [
-    {
-      "symbol": "SPY",
-      "qty": 135.791,
-      "side": "long",
-      "avg_entry_price": 708.251992,
-      "current_price": 716.09,
-      "unrealized_pl": 1064.330944,
-      "unrealized_plpc": 0.01107,
-      "market_value": 97238.57719
-    }
-  ]
+  "positions": []
 }
