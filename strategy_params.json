@@ -15,16 +15,16 @@
   },
   "trend_following": {
     "fast_ema": {
-      "GLD": 75,
+      "GLD": 64,
       "USO": 85,
       "SPY": 56,
-      "QQQ": 75
+      "QQQ": 64
     },
     "slow_ema": {
-      "GLD": 200,
-      "USO": 198,
+      "GLD": 170,
+      "USO": 139,
       "SPY": 178,
-      "QQQ": 292
+      "QQQ": 300
     },
     "trailing_stop_atr_multiple": {
       "GLD": 2.415,
