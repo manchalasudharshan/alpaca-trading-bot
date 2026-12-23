@@ -13,7 +13,7 @@
         "equity_at_entry": 100456.74
       }
     },
-    "pnl_date": "2026-12-22",
+    "pnl_date": "2026-12-23",
     "daily_realized_pnl": 0.0,
     "trades_closed_today": 0
   },
@@ -28,5 +28,5 @@
   "trading_halted": false,
   "halt_reason": null,
   "halt_at": null,
-  "saved_at": "2026-12-22T23:55:08.353837+00:00"
+  "saved_at": "2026-12-23T00:00:14.717068+00:00"
 }
