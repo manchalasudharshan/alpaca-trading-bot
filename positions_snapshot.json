@@ -1,6 +1,6 @@
 {
-  "snapshot_at": "2026-12-29T14:55:10.221256+00:00",
-  "equity": 100218.19,
+  "snapshot_at": "2026-12-29T15:00:10.498745+00:00",
+  "equity": 100200.84,
   "peak_equity": 104307.79,
   "equity_market_open": true,
   "positions": [
@@ -9,10 +9,10 @@
       "qty": 1.865947433,
       "side": "long",
       "avg_entry_price": 48379.989450314,
-      "current_price": 48373.3,
-      "unrealized_pl": -12.482162,
-      "unrealized_plpc": -0.00014,
-      "market_value": 90262.034961
+      "current_price": 48364.0,
+      "unrealized_pl": -29.835473,
+      "unrealized_plpc": -0.00033,
+      "market_value": 90244.68165
     }
   ]
 }
