@@ -1,18 +1,18 @@
 {
-  "snapshot_at": "2026-12-30T20:55:10.715822+00:00",
-  "equity": 100039.44,
+  "snapshot_at": "2026-12-30T21:00:10.086780+00:00",
+  "equity": 100016.9,
   "peak_equity": 104307.79,
-  "equity_market_open": true,
+  "equity_market_open": false,
   "positions": [
     {
       "symbol": "BTCUSD",
       "qty": 1.865947433,
       "side": "long",
       "avg_entry_price": 48379.989450314,
-      "current_price": 48277.5,
-      "unrealized_pl": -191.239926,
-      "unrealized_plpc": -0.00212,
-      "market_value": 90083.277197
+      "current_price": 48265.42,
+      "unrealized_pl": -213.780571,
+      "unrealized_plpc": -0.00237,
+      "market_value": 90060.736552
     }
   ]
 }
