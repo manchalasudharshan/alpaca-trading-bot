@@ -1,8 +1,8 @@
 {
-  "snapshot_at": "2026-12-31T20:55:10.250522+00:00",
+  "snapshot_at": "2026-12-31T21:00:09.683617+00:00",
   "equity": 101574.18,
   "peak_equity": 106232.14,
-  "equity_market_open": true,
+  "equity_market_open": false,
   "positions": [
     {
       "symbol": "BTCUSD",
